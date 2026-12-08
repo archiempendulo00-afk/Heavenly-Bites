@@ -1,4 +1,4 @@
-# WEDE-5020-Final-POE-Part
+# Heavenly Bites
 
 A comprehensive web development project showcasing a multi-page website built with HTML, CSS, and JavaScript. This project demonstrates practical web development skills including responsive design, user interaction, and SEO optimization.
 
